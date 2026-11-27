@@ -1,0 +1,15 @@
+print("Enter the following details:\n")
+
+studentName = input("Enter your Full Name: ")
+studentSN = input("Enter your Student Number: ")
+studentMobile = input("Enter your Mobile Number: ")
+studentEmail = input("Enter your Email Address: ")
+studentBalance = input("Enter your balance: ")
+
+print()
+print("-" * 15, studentName, "-" * 15)
+print("SN:", studentSN)
+print("Mobile:", studentMobile)
+print("Email:", studentEmail)
+print("Balance: $", studentBalance)
+print("-" * 55)

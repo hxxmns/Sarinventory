@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|c:\\users\\user\\onedrive\\documents\\kirby\\tryulit\\tryulit\\forms\\updateproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|solutionrelative:tryulit\\forms\\updateproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\forms\\updateproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|solutionrelative:tryulit\\forms\\updateproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|c:\\users\\user\\onedrive\\documents\\kirby\\tryulit\\tryulit\\forms\\productlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|solutionrelative:tryulit\\forms\\productlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|c:\\users\\user\\onedrive\\documents\\kirby\\tryulit\\tryulit\\classes\\database1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|solutionrelative:tryulit\\classes\\database1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\forms\\productlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|solutionrelative:tryulit\\forms\\productlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|c:\\users\\user\\onedrive\\documents\\kirby\\tryulit\\tryulit\\forms\\homepageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|solutionrelative:tryulit\\forms\\homepageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\forms\\debitlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|solutionrelative:tryulit\\forms\\debitlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\forms\\sellform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|solutionrelative:tryulit\\forms\\sellform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|c:\\users\\user\\onedrive\\documents\\kirby\\tryulit\\tryulit\\forms\\balanceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|solutionrelative:tryulit\\forms\\balanceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\forms\\balanceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|solutionrelative:tryulit\\forms\\balanceform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|c:\\users\\user\\onedrive\\documents\\kirby\\tryulit\\tryulit\\forms\\forgotpinform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|solutionrelative:tryulit\\forms\\forgotpinform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|c:\\users\\user\\onedrive\\documents\\kirby\\tryulit\\tryulit\\forms\\loginpageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{664A8D7C-CD07-42DD-9ABD-6B9504E5E4B2}|tryulit\\tryulit.csproj|solutionrelative:tryulit\\forms\\loginpageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f37f5141-198e-4181-9582-7b026ee8f915}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1939423015:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdateProductForm.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\UpdateProductForm.cs",
+              "RelativeDocumentMoniker": "tryulit\\FORMS\\UpdateProductForm.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\UpdateProductForm.cs",
+              "RelativeToolTip": "tryulit\\FORMS\\UpdateProductForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-27T11:21:26.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateProductForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\UpdateProductForm.cs",
+              "RelativeDocumentMoniker": "tryulit\\FORMS\\UpdateProductForm.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\UpdateProductForm.cs [Design]",
+              "RelativeToolTip": "tryulit\\FORMS\\UpdateProductForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-27T11:21:24.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductList.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\ProductList.cs",
+              "RelativeDocumentMoniker": "tryulit\\FORMS\\ProductList.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\ProductList.cs",
+              "RelativeToolTip": "tryulit\\FORMS\\ProductList.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAAwMcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-27T11:20:04.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductList.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\ProductList.cs",
+              "RelativeDocumentMoniker": "tryulit\\FORMS\\ProductList.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\ProductList.cs [Design]",
+              "RelativeToolTip": "tryulit\\FORMS\\ProductList.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-27T11:19:43.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomepageForm.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\HomepageForm.cs",
+              "RelativeDocumentMoniker": "tryulit\\FORMS\\HomepageForm.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\HomepageForm.cs",
+              "RelativeToolTip": "tryulit\\FORMS\\HomepageForm.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAxwHkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T09:48:05.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Database1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\CLASSES\\Database1.cs",
+              "RelativeDocumentMoniker": "tryulit\\CLASSES\\Database1.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\CLASSES\\Database1.cs",
+              "RelativeToolTip": "tryulit\\CLASSES\\Database1.cs",
+              "ViewState": "AgIAAHwBAAAAAAAAAAAowI0BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T04:13:35.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DebitList.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\DebitList.cs",
+              "RelativeDocumentMoniker": "tryulit\\FORMS\\DebitList.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\DebitList.cs [Design]",
+              "RelativeToolTip": "tryulit\\FORMS\\DebitList.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T05:13:32.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SellForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\SellForm.cs",
+              "RelativeDocumentMoniker": "tryulit\\FORMS\\SellForm.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\SellForm.cs [Design]",
+              "RelativeToolTip": "tryulit\\FORMS\\SellForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T05:05:33.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BalanceForm.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\BalanceForm.cs",
+              "RelativeDocumentMoniker": "tryulit\\FORMS\\BalanceForm.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\BalanceForm.cs",
+              "RelativeToolTip": "tryulit\\FORMS\\BalanceForm.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAuwJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T04:42:47.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BalanceForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\BalanceForm.cs",
+              "RelativeDocumentMoniker": "tryulit\\FORMS\\BalanceForm.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\BalanceForm.cs [Design]",
+              "RelativeToolTip": "tryulit\\FORMS\\BalanceForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-26T04:40:58.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ForgotPinForm.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\ForgotPinForm.cs",
+              "RelativeDocumentMoniker": "tryulit\\FORMS\\ForgotPinForm.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\ForgotPinForm.cs",
+              "RelativeToolTip": "tryulit\\FORMS\\ForgotPinForm.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAywGAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-19T11:09:09.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginPageForm.cs",
+              "DocumentMoniker": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\LoginPageForm.cs",
+              "RelativeDocumentMoniker": "tryulit\\FORMS\\LoginPageForm.cs",
+              "ToolTip": "C:\\Users\\user\\OneDrive\\Documents\\Kirby\\tryulit\\tryulit\\FORMS\\LoginPageForm.cs",
+              "RelativeToolTip": "tryulit\\FORMS\\LoginPageForm.cs",
+              "ViewState": "AgIAAIgCAAAAAAAAAAAAwJYCAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T10:25:05.41Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
